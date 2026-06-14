@@ -1,0 +1,78 @@
+*{
+  padding: 0%;
+  margin: 0%;
+
+}
+body{
+  font-family: 'Times New Roman', Times, serif;
+  background-color: antiquewhite;
+}
+.container{
+  width: 400px;
+  margin: 30px auto;
+
+  h2{
+    text-align: center;
+    font-size: 3rem;
+  }
+
+}
+h1{
+  text-align: center;
+  font-size: 3.5rem;
+
+}
+
+label{
+  display: block;
+  margin-top: 10px;
+  font-size: larger;
+}
+
+
+input{
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+}
+
+button{
+  width: 106%;
+  padding: 10px;
+  margin-top: 15px;
+  cursor: pointer;
+  background-color: black;
+  color: white;
+
+}
+button:hover{
+  font-size: larger;
+}
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.9);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.full-image {
+  max-width: 90%;
+  max-height: 90%;
+}
+
+.close {
+  position: absolute;
+  top: 20px;
+  right: 30px;
+
+  color: white;
+  font-size: 35px;
+  cursor: pointer;
+}
+
